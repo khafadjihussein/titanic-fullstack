@@ -1,0 +1,7 @@
+body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;padding:24px}
+.container{max-width:840px;margin:0 auto}
+.card{border:1px solid #e5e7eb;border-radius:12px;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(220px,1fr));gap:12px;margin:12px 0}
+label{display:flex;flex-direction:column;gap:6px}
+input,select,button{padding:8px;border:1px solid #d1d5db;border-radius:8px}
+button{cursor:pointer}
